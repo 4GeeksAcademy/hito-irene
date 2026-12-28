@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="HealthCore — Servicios de Salud Ambulatoria. 12 clínicas en EE. UU. y Reino Unido. Atención médica de calidad con innovación digital." />
+  <title>HealthCore — Servicios de Salud Ambulatoria</title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            health: {
+              50: '#f0f7ff',
+              100: '#e0effe',
+              200: '#baddfd',
+              300: '#7ec2fb',
+              400: '#3ba3f7',
+              500: '#0a7fe0',
+              600: '#0066b8',
+              700: '#005299',
+              800: '#00447e',
+              900: '#003966',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <meta name="theme-color" content="#0066b8" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "HealthCore",
+    "description": "Servicios de Salud Ambulatoria con 12 clínicas en EE. UU. y Reino Unido",
+    "foundingDate": "2011",
+    "numberOfEmployees": "200",
+    "revenue": "28000000 USD",
+    "areaServed": ["US", "GB"],
+    "medicalSpecialty": "AmbulatoryCare",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": ["US", "GB"]
+    }
+  }
+  </script>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased">
+
+  <noscript>
+    <div class="bg-yellow-100 border-b border-yellow-200 text-yellow-800 text-sm text-center p-3" role="alert">
+      ⚠️ Esta página requiere JavaScript para algunas funcionalidades interactivas. Por favor, actívalo en tu navegador.
+    </div>
+  </noscript>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16" aria-label="Navegación principal">
+      <a href="index.html" class="flex items-center space-x-2" aria-label="HealthCore inicio">
+        <span class="text-xl sm:text-2xl font-bold text-health-600">HealthCore</span>
+        <span class="text-xs text-gray-400 hidden sm:inline">|</span>
+        <span class="text-xs text-gray-500 hidden sm:inline">Servicios de Salud Ambulatoria</span>
+      </a>
+      <!-- Mobile menu toggle (simplified) -->
+      <button id="mobileMenuBtn" class="md:hidden p-2 text-gray-600 hover:text-health-600" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <svg class="w-6 h-6" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+      <div class="hidden md:flex items-center space-x-6" id="navLinks">
+        <a href="index.html" class="text-health-600 font-medium text-sm hover:text-health-800" aria-current="page">Inicio</a>
+        <a href="#about" class="text-gray-600 font-medium text-sm hover:text-health-600">Nosotros</a>
+        <a href="#clinics" class="text-gray-600 font-medium text-sm hover:text-health-600">Clínicas</a>
+        <a href="#ai" class="text-gray-600 font-medium text-sm hover:text-health-600">HealthCore Digital</a>
+        <a href="application.html" class="bg-health-600 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-health-700 transition">Solicitar Cita</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="relative bg-gradient-to-br from-health-900 via-health-700 to-health-500 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+            Tu salud, <br />
+            <span class="text-health-200">sin fronteras</span>
+          </h1>
+          <p class="mt-6 text-lg md:text-xl text-health-100 leading-relaxed">
+            HealthCore ofrece servicios de salud ambulatoria de excelencia en <strong>12 clínicas</strong> 
+            distribuidas entre Estados Unidos y el Reino Unido. Más de <strong>200 profesionales</strong> 
+            dedicados a tu bienestar.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="application.html" class="inline-block bg-white text-health-700 font-semibold px-8 py-3 rounded-lg shadow-lg hover:bg-gray-100 transition">
+              Solicitar una cita
+            </a>
+            <a href="#about" class="inline-block border-2 border-white text-white font-semibold px-8 py-3 rounded-lg hover:bg-white hover:text-health-700 transition">
+              Conocer más
+            </a>
+          </div>
+        </div>
+        <div class="md:block">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-white/10 rounded-xl p-6 backdrop-blur-sm">
+              <p class="text-3xl font-bold">12</p>
+              <p class="text-health-200 text-sm">Clínicas</p>
+            </div>
+            <div class="bg-white/10 rounded-xl p-6 backdrop-blur-sm">
+              <p class="text-3xl font-bold">200+</p>
+              <p class="text-health-200 text-sm">Profesionales</p>
+            </div>
+            <div class="bg-white/10 rounded-xl p-6 backdrop-blur-sm">
+              <p class="text-3xl font-bold">$28M</p>
+              <p class="text-health-200 text-sm">Ingresos anuales</p>
+            </div>
+            <div class="bg-white/10 rounded-xl p-6 backdrop-blur-sm">
+              <p class="text-3xl font-bold">2011</p>
+              <p class="text-health-200 text-sm">Fundación</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / NOSOTROS ===== -->
+  <section id="about" class="py-16 md:py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Sobre HealthCore</h2>
+        <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">
+          Fundada en 2011, HealthCore es una red de servicios de salud ambulatoria con presencia 
+          en Estados Unidos y Reino Unido. Atendemos a miles de pacientes cada año con un equipo 
+          de más de 200 profesionales.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-xl p-8 shadow-sm border border-gray-100">
+          <div class="w-12 h-12 bg-health-100 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-health-600" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900">Misión</h3>
+          <p class="mt-3 text-gray-600">
+            Proporcionar atención médica ambulatoria accesible y de alta calidad, 
+            superando las barreras geográficas entre EE. UU. y el Reino Unido.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl p-8 shadow-sm border border-gray-100">
+          <div class="w-12 h-12 bg-health-100 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-health-600" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900">Innovación</h3>
+          <p class="mt-3 text-gray-600">
+            Estamos construyendo HealthCore Digital: una plataforma unificada con inteligencia 
+            artificial para optimizar la documentación clínica, reducir ausencias y mejorar la facturación.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl p-8 shadow-sm border border-gray-100">
+          <div class="w-12 h-12 bg-health-100 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-health-600" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900">Alcance Global</h3>
+          <p class="mt-3 text-gray-600">
+            12 clínicas en 5 regiones: Texas, Florida y Georgia en EE. UU.; Londres y 
+            Manchester en el Reino Unido. Operamos bajo HIPAA y RGPD.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KEY METRICS ===== -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center text-gray-900 mb-4">HealthCore en cifras</h2>
+      <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+        Datos clave de nuestra operación y los retos que estamos abordando con HealthCore Digital.
+      </p>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="bg-red-50 rounded-xl p-6 text-center border border-red-100">
+          <p class="text-3xl font-bold text-red-600">22%</p>
+          <p class="text-sm text-gray-600 mt-2">Tasa de inasistencia a citas</p>
+        </div>
+        <div class="bg-red-50 rounded-xl p-6 text-center border border-red-100">
+          <p class="text-3xl font-bold text-red-600">$1.8M</p>
+          <p class="text-sm text-gray-600 mt-2">Pérdidas anuales por ausencias</p>
+        </div>
+        <div class="bg-red-50 rounded-xl p-6 text-center border border-red-100">
+          <p class="text-3xl font-bold text-red-600">14%</p>
+          <p class="text-sm text-gray-600 mt-2">Rechazo de reclamaciones (EE. UU.)</p>
+        </div>
+        <div class="bg-health-50 rounded-xl p-6 text-center border border-health-100">
+          <p class="text-3xl font-bold text-health-600">35 min</p>
+          <p class="text-sm text-gray-600 mt-2">Tiempo administrativo / clínico / día</p>
+        </div>
+        <div class="bg-health-50 rounded-xl p-6 text-center border border-health-100">
+          <p class="text-3xl font-bold text-health-600">~120</p>
+          <p class="text-sm text-gray-600 mt-2">Clínicos afectados</p>
+        </div>
+        <div class="bg-health-50 rounded-xl p-6 text-center border border-health-100">
+          <p class="text-3xl font-bold text-health-600">47 días</p>
+          <p class="text-sm text-gray-600 mt-2">Tiempo de contratación clínica</p>
+        </div>
+        <div class="bg-health-50 rounded-xl p-6 text-center border border-health-100">
+          <p class="text-3xl font-bold text-health-600">5-8%</p>
+          <p class="text-sm text-gray-600 mt-2">Promedio del sector (reclamaciones)</p>
+        </div>
+        <div class="bg-yellow-50 rounded-xl p-6 text-center border border-yellow-100">
+          <p class="text-3xl font-bold text-yellow-600">—</p>
+          <p class="text-sm text-gray-600 mt-2">Visibilidad ejecutiva en tiempo real</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CLINICS ===== -->
+  <section id="clinics" class="py-16 md:py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Nuestras Clínicas</h2>
+        <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">
+          12 clínicas distribuidas en 5 regiones, ofreciendo atención ambulatoria 
+              con los más altos estándares de calidad.
+        </p>
+      </div>
+
+      <!-- US Clinics -->
+      <div class="mb-12">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-blue-100 text-blue-700 text-sm font-bold">US</span>
+          <h3 class="text-2xl font-bold text-gray-900">Estados Unidos</h3>
+          <span class="text-sm text-gray-500 bg-gray-200 px-3 py-1 rounded-full">9 clínicas</span>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Texas -->
+          <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+            <div class="h-2 bg-health-500"></div>
+            <div class="p-6">
+              <h4 class="text-lg font-semibold text-gray-900">Texas</h4>
+              <p class="text-sm text-gray-500 mt-1">3 clínicas</p>
+              <ul class="mt-4 space-y-2 text-sm text-gray-600">
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-health-400"></span>
+                  Clínica 01 <span class="text-xs text-gray-400">(ubicación pendiente de confirmar)</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-health-400"></span>
+                  Clínica 02 <span class="text-xs text-gray-400">(ubicación pendiente de confirmar)</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-health-400"></span>
+                  Clínica 03 <span class="text-xs text-gray-400">(ubicación pendiente de confirmar)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Florida -->
+          <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+            <div class="h-2 bg-green-500"></div>
+            <div class="p-6">
+              <h4 class="text-lg font-semibold text-gray-900">Florida</h4>
+              <p class="text-sm text-gray-500 mt-1">3 clínicas</p>
+              <ul class="mt-4 space-y-2 text-sm text-gray-600">
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-green-400"></span>
+                  Clínica 04 <span class="text-xs text-gray-400">(ubicación pendiente de confirmar)</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-green-400"></span>
+                  Clínica 05 <span class="text-xs text-gray-400">(ubicación pendiente de confirmar)</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-green-400"></span>
+                  Clínica 06 <span class="text-xs text-gray-400">(ubicación pendiente de confirmar)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Georgia -->
+          <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+            <div class="h-2 bg-purple-500"></div>
+            <div class="p-6">
+              <h4 class="text-lg font-semibold text-gray-900">Georgia</h4>
+              <p class="text-sm text-gray-500 mt-1">3 clínicas</p>
+              <ul class="mt-4 space-y-2 text-sm text-gray-600">
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-purple-400"></span>
+                  Clínica 07 <span class="text-xs text-gray-400">(ubicación pendiente de confirmar)</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-purple-400"></span>
+                  Clínica 08 <span class="text-xs text-gray-400">(ubicación pendiente de confirmar)</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-purple-400"></span>
+                  Clínica 09 <span class="text-xs text-gray-400">(ubicación pendiente de confirmar)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- UK Clinics -->
+      <div>
+        <div class="flex items-center gap-3 mb-6">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-red-100 text-red-700 text-sm font-bold">UK</span>
+          <h3 class="text-2xl font-bold text-gray-900">Reino Unido</h3>
+          <span class="text-sm text-gray-500 bg-gray-200 px-3 py-1 rounded-full">3 clínicas</span>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <!-- London -->
+          <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+            <div class="h-2 bg-red-500"></div>
+            <div class="p-6">
+              <h4 class="text-lg font-semibold text-gray-900">Londres</h4>
+              <p class="text-sm text-gray-500 mt-1">2 clínicas</p>
+              <ul class="mt-4 space-y-2 text-sm text-gray-600">
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-red-400"></span>
+                  Clínica 10 <span class="text-xs text-gray-400">(ubicación pendiente de confirmar)</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-red-400"></span>
+                  Clínica 11 <span class="text-xs text-gray-400">(ubicación pendiente de confirmar)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Manchester -->
+          <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+            <div class="h-2 bg-orange-500"></div>
+            <div class="p-6">
+              <h4 class="text-lg font-semibold text-gray-900">Mánchester</h4>
+              <p class="text-sm text-gray-500 mt-1">1 clínica</p>
+              <ul class="mt-4 space-y-2 text-sm text-gray-600">
+                <li class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-orange-400"></span>
+                  Clínica 12 <span class="text-xs text-gray-400">(ubicación pendiente de confirmar)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HEALTHCORE DIGITAL (AI) ===== -->
+  <section id="ai" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900">HealthCore Digital</h2>
+        <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">
+          Nuestra plataforma unificada de datos con inteligencia artificial para transformar 
+          la experiencia de salud.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-gray-50 rounded-xl p-6 border border-gray-100">
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">📋 Documentación Clínica IA</h3>
+          <p class="text-sm text-gray-600">
+            Asistencia de PNL/LLMs para resumir consultas médicas y reducir el tiempo 
+            administrativo de 35 min/día por clínico.
+          </p>
+        </div>
+        <div class="bg-gray-50 rounded-xl p-6 border border-gray-100">
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">📅 Predicción de No-Shows</h3>
+          <p class="text-sm text-gray-600">
+            Modelo predictivo para identificar citas de alto riesgo y activar recordatorios 
+            automáticos, reduciendo la tasa de inasistencia del 22%.
+          </p>
+        </div>
+        <div class="bg-gray-50 rounded-xl p-6 border border-gray-100">
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">💰 Auditoría de Facturación</h3>
+          <p class="text-sm text-gray-600">
+            Sistema de IA que escanea notas clínicas, sugiere códigos de facturación y 
+            detecta errores antes del envío para reducir el 14% de rechazos.
+          </p>
+        </div>
+        <div class="bg-gray-50 rounded-xl p-6 border border-gray-100">
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">🔍 Búsqueda de Cumplimiento</h3>
+          <p class="text-sm text-gray-600">
+            Asistente RAG para resolver dudas sobre HIPAA/RGPD y consolidar logs de 
+            auditoría de forma automatizada.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEADERSHIP ===== -->
+  <section id="leadership" class="py-16 md:py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Liderazgo Ejecutivo</h2>
+        <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">
+          El equipo directivo que guía a HealthCore hacia la excelencia en salud ambulatoria.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-8 text-center">
+          <div class="w-20 h-20 bg-health-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-10 h-10 text-health-600" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900">Dra. Sandra Okonkwo</h3>
+          <p class="text-health-600 font-medium">CEO</p>
+          <p class="text-sm text-gray-500 mt-3">
+            Busca un panel ejecutivo unificado en tiempo real con reportes automáticos 
+            semanales y asistencia en lenguaje natural para toma de decisiones.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-8 text-center">
+          <div class="w-20 h-20 bg-health-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-10 h-10 text-health-600" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900">James Osei</h3>
+          <p class="text-health-600 font-medium">Director de TI (CTO) — Austin</p>
+          <p class="text-sm text-gray-500 mt-3">
+            Lidera la creación de la API central de HealthCore, el monitoreo en tiempo real 
+            y la plataforma HealthCore Digital.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="py-16 bg-health-600">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-white">¿Listo para tu próxima cita?</h2>
+      <p class="mt-4 text-lg text-health-100 max-w-2xl mx-auto">
+        Solicita tu cita en línea y únete a los miles de pacientes que confían en HealthCore 
+        para su salud y bienestar.
+      </p>
+      <a href="application.html" class="mt-8 inline-block bg-white text-health-700 font-semibold px-10 py-4 rounded-lg shadow-lg text-lg hover:bg-gray-100 transition">
+        Solicitar una cita ahora
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-gray-900 text-gray-400 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8">
+        <div>
+          <h4 class="text-white font-bold text-lg mb-4">HealthCore</h4>
+          <p class="text-sm">Servicios de Salud Ambulatoria</p>
+          <p class="text-sm mt-2">Fundada en 2011</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Jurisdicciones</h4>
+          <ul class="space-y-2 text-sm">
+            <li>🇺🇸 EE. UU. — Texas, Florida, Georgia</li>
+            <li>🇬🇧 Reino Unido — Londres, Mánchester</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Cumplimiento Normativo</h4>
+          <ul class="space-y-2 text-sm">
+            <li>HIPAA (EE. UU.)</li>
+            <li>RGPD (Reino Unido)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-8 pt-8 border-t border-gray-700 text-center text-sm">
+        <p>&copy; 2026 HealthCore. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile menu toggle script -->
+  <script>
+    (function() {
+      const btn = document.getElementById('mobileMenuBtn');
+      const nav = document.getElementById('navLinks');
+      if (btn && nav) {
+        btn.addEventListener('click', function() {
+          const expanded = btn.getAttribute('aria-expanded') === 'true' ? false : true;
+          nav.classList.toggle('hidden');
+          nav.classList.toggle('flex');
+          nav.classList.toggle('flex-col');
+          nav.classList.toggle('absolute');
+          nav.classList.toggle('top-16');
+          nav.classList.toggle('left-0');
+          nav.classList.toggle('right-0');
+          nav.classList.toggle('bg-white');
+          nav.classList.toggle('shadow-md');
+          nav.classList.toggle('p-4');
+          nav.classList.toggle('space-y-3');
+          nav.classList.toggle('z-50');
+          btn.setAttribute('aria-expanded', expanded);
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
